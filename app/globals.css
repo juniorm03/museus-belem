@@ -5,15 +5,15 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-    --color-museus-primaria: #1B4332; /*Fundos escuros, botões, marca*/
-    --color-museus-secundaria: #52796f; /*Ícones, estados hover*/
-    --color-museus-contraste: #1D3F5E; /*Tags. blocos de destaque*/
-    --color-museus-apoio: #2A6F97; /*Links, gráficos, mapas*/
-    --color-museus-acento: #C89B3C; /*Bordas, ícones, indicadores de atividade*/
-    --color-museus-acentoAlt: #A6543A; /*Bordas, ícones, indicadores de atividade*/
-    --color-museus-fundo: #F5F0E6;
-    --color-museus-fundoAlt: #E3DDCF;
-    --color-museus-texto: #1C1B18;
+    --color-museus-primaria: #F0BE28; /*Fundos escuros, botões, marca*/
+    --color-museus-secundaria: #2C416D; /*Ícones, estados hover*/
+    --color-museus-contraste:#E99F20; /*Tags. blocos de destaque*/
+    --color-museus-apoio: #234C38; /*Links, gráficos, mapas*/
+    --color-museus-acento: #C33227; /*Bordas, ícones, indicadores de atividade*/
+    --color-museus-acentoAlt: #63A1FF; /*Bordas, ícones, indicadores de atividade*/
+    --color-museus-fundo: #FAFAF9;
+    --color-museus-fundoAlt: #E7E7E4;
+    --color-museus-texto: #17171C;
 
     --font-titulos: "Lora", serif;
     --font-subtitulos: "Lora", serif;
